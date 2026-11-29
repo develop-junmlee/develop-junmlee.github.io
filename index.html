@@ -10,10 +10,14 @@
     h1 { margin: 0 0 8px; }
     p { color: #aeb4bb; line-height: 1.6; }
     a { color: #ffb74d; }
-    .app { display: block; margin: 16px 0; padding: 16px; border: 1px solid #30363d; border-radius: 10px; text-decoration: none; }
+    .app { margin: 16px 0; padding: 16px; border: 1px solid #30363d; border-radius: 10px; }
     .app:hover { border-color: #ffb74d; }
+    .app .name { display: block; text-decoration: none; }
     .app strong { display: block; color: #e8eaed; font-size: 1.15em; margin-bottom: 4px; }
+    .app .name:hover strong { color: #ffb74d; }
     .app span { color: #aeb4bb; line-height: 1.6; }
+    .play { display: inline-block; margin-top: 12px; padding: 6px 14px; border: 1px solid #ffb74d; border-radius: 999px; text-decoration: none; font-size: 0.9em; }
+    .play:hover { background: #ffb74d; color: #121417; }
   </style>
 </head>
 <body>
@@ -21,20 +25,28 @@
     <h1>develop-junmlee</h1>
     <p>Android 앱 · Android apps</p>
 
-    <a class="app" href="com.modu.festival/">
-      <strong>모두의 축제 (Modu Festival)</strong>
-      <span>지금 가기 좋은 전국 축제를 지도와 목록으로. 진행 중·예정 축제와 축제 이야기를 한눈에.</span>
-    </a>
+    <div class="app">
+      <a class="name" href="com.modu.festival/">
+        <strong>모두의 축제 (Modu Festival)</strong>
+        <span>지금 가기 좋은 전국 축제를 지도와 목록으로. 진행 중·예정 축제와 축제 이야기를 한눈에.</span>
+      </a>
+    </div>
 
-    <a class="app" href="com.pocket.toolbox/">
-      <strong>모두의 도구 (Tools for All)</strong>
-      <span>자, 수평계, 나침반, 각도기, 소음·조도 측정, 손전등, 진동계, 구조 사이렌을 앱 하나로.</span>
-    </a>
+    <div class="app">
+      <a class="name" href="com.pocket.toolbox/">
+        <strong>모두의 도구 (Tools for All)</strong>
+        <span>자, 수평계, 나침반, 각도기, 소음·조도 측정, 손전등, 진동계, 구조 사이렌을 앱 하나로.</span>
+      </a>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.pocket.toolbox">Google Play에서 받기</a>
+    </div>
 
-    <a class="app" href="com.devterm/">
-      <strong>Dev Terminal</strong>
-      <span>루팅 없이 쓰는 개발자용 네트워크 터미널. ping, curl, dig 등을 휴대폰에서 바로.</span>
-    </a>
+    <div class="app">
+      <a class="name" href="com.devterm/">
+        <strong>Dev Terminal</strong>
+        <span>루팅 없이 쓰는 개발자용 네트워크 터미널. ping, curl, dig 등을 휴대폰에서 바로.</span>
+      </a>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.devterm">Google Play에서 받기</a>
+    </div>
 
     <p>문의 · Contact: <a href="mailto:develop.junmlee@gmail.com">develop.junmlee@gmail.com</a></p>
   </main>
